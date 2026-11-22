@@ -483,7 +483,11 @@ Topics
 
 </td></tr>
 <tr><td>Oct 30, Fri</td><td>T8</td><td>
-/No tutorial due to Amalthea/
+Topics
+<ul>
+<li>/No tutorial due to Amalthea/</li>
+</ul>
+
 Assignment:
 <a href="https://drive.google.com/drive/folders/1ybyPiNYI5DZvWuvHqebnKAR2_mrrkjlk" target=\"_blank\">A-6</a> (due 10 Nov)<br>
 </td></tr>
@@ -505,8 +509,7 @@ Project Tasks
 
 </td></tr>
 <tr><td>Nov 06, Fri</td><td>T9</td><td>
-
-- Calculation of wind loads as per IS 875-3.
+'- Calculation of wind loads as per IS 875-3.
 - <a href="https://skyciv.com/docs/tech-notes/loading/is-875-3-wind-load-calculation-example/" target=\"_blank\">Design calculation example</a>
 </td></tr>
 <tr><td>Nov 10, Tue</td><td>L27</td><td>
@@ -523,7 +526,7 @@ Topics
 <tr><td>Nov 12, Thu</td><td>L28</td><td>
 Topics
 <ul>
-<li>Calculation of earthquake loads as per IS 1893.</li>
+<li>Calculation of earthquake loads as per IS 1893 (equivalent static method).</li>
 </ul>
 
 Project Tasks
@@ -541,19 +544,21 @@ Tutorial:
 <tr><td>Nov 17, Tue</td><td>L29</td><td>
 Topics
 <ul>
-<li>Design example / case study.</li>
+<li>Revision of different topics.</li>
 </ul>
 
 </td></tr>
 <tr><td>Nov 19, Thu</td><td>L30</td><td>
 Topics
 <ul>
-<li>Design example / case study.</li>
+<li>Guest lecture on practical design process and requirements.</li>
 </ul>
 
 </td></tr>
-<tr><td></td><td></td><td>
-Nov 20 to 28: Exam 2 window
+<tr><td>Nov 20, Fri</td><td></td><td>
+'- Nov 20 to 28: Exam 2 window
+- Nov 20, 17:00 – 18:30 hrs - Exam 2 (AB 11/102)
+- End Sem Exam scores: average: 64, median: 66, maximum: 90
 </td></tr>
 </table>
 #+END_EXPORT
