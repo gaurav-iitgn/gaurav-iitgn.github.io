@@ -1,0 +1,376 @@
+#+TITLE: CE 302: Structural Analysis - Spring 2027
+# #+OPTIONS: 
+#+OPTIONS: toc:1
+#+MACRO: mtime (eval (format-time-string "%d-%B-%Y" (nth 5 (file-attributes buffer-file-name))))
+
+* Basic Information
+|-------------------+----------------------------------------------------------------------------------------|
+| Class timings     | Monday, 11:30 - 12:50 and Thursday, 8:30 - 9:50                                        |
+| Class location    | AB 7/106                                                                               |
+|-------------------+----------------------------------------------------------------------------------------|
+| Tutorial timings  | Wednesday, 11:30 - 12:50                                                               |
+| Tutorial location | AB 7/106                                                                               |
+|-------------------+----------------------------------------------------------------------------------------|
+| Instructor        | Gaurav Srivastava (gauravs@iitgn.ac.in)                                                |
+|-------------------+----------------------------------------------------------------------------------------|
+| TAs               | Lokesh Kumbala (lokesh.kumbala@iitgn.ac.in) and Manas Parmar (manasparmar@iitgn.ac.in) |
+|-------------------+----------------------------------------------------------------------------------------|
+
+- Assignments and tutorials will be posted in this [[https://drive.google.com/drive/folders/1NvAcHZD4ry_Q6HShCbuJy7iUFx2tylvt?usp=sharing][Google folder]]
+
+* Course objectives, syllabus, books, pre-requisites
+** Objectives
+- To learn fundamentals of structural analysis.
+- To develop simple computer programs to perform structural analysis.
+
+** After finishing this course, you will
+- know how to analyse simple structures by hand
+- know how to use computer programming to analyze large structural systems
+- understand linear analysis of structures
+
+** Syllabus
+- Review of some concepts from Mechanics of Solids.
+- Degrees of indeterminacy (static and kinematic).
+- Types and analysis of trusses, cables, arches, beams, columns and frames.
+- Specific methods to be covered: moment area theorem; conjugate beam method; principle of virtual work; energy method; Castigliano’s theorems; unit-load and unit-displacement theorems; reciprocal theorems; Betti's and Maxwell's theorem; method of consistent deformations; slope-deflection method; displacement based methods; moment distribution method; column analogy method
+- Influence lines; Muller-Breslau's principle
+- Matrix method of analysis (if time permits)
+
+** Text Book
+- Structural Analysis 5th edition - Devdas Menon, Narosa Publishing House Pvt. Ltd.
+
+** Reference Books
+- Structural Analysis - R.C. Hibbeler, Prentice Hall.
+- Structural Analysis - Aslam Kassimali, Cengage Learning.
+- Matrix Structural Analysis - W. McGuire, R.H. Gallagher, R.D. Ziemian (available here: http://www.mastan2.com/textbook.html).
+
+** Software
+- Simple computer codes for analysis will be developed in Python.
+- SAP2000 will be used for more complicated analyses.
+
+** Video lectures
+- Recorded lectures covering most of the syllabus are available [[https://www.youtube.com/watch?v=KU9GYaHTggY&list=PLKg8NoX0BvK3NuUsHHFGsEV4bZ2UkPFa7][here]].
+- Notes used for the video lectures can be downloaded from [[https://drive.google.com/file/d/11r7tvgJRdWneozB_me78v2imqQutjZBC/view?usp=sharing][this link]].
+- You may use these to revise/learn in advance certain topics.
+
+** Pre-requisites
+- Curiosity about how structural systems (buildings, bridges, dams, etc.) are designed -- analysis is essential for design.
+- Good background of solid mechanics and any programming language.
+
+
+* Course Policies
+** Etiquette
+- Please be considerate about everyone's time.
+- In all emails pertaining to this course, please have "CE302" in the subject line.
+	- (note that there is no space or hyphen or anything between CE and 302)
+
+** Cheating and Plagiarism
+Cheating cases (assignments/codes/exams/project) will be dealt with in accordance with the Institute norms. It is expected that everyone will uphold the honor code.
+
+** Use of AI tools
+`AI tools' means generative AI systems that produce or substantially rewrite text, code, solutions or images, including chatbots and code assistants. Basic spelling and grammar checkers are excluded.
+
+| Assessment Component      | AI use                                                                            |
+|---------------------------+-----------------------------------------------------------------------------------|
+| Assignments               | Permitted but discouraged, as they build the skills tested in tutorials and exams |
+| Tutorials, Exam 1, Exam 2 | Not permitted during the session or exams                                         |
+| Project                   | Permitted and encouraged                                                          |
+
+- AI tools may be used to study and prepare for any component.
+- *Declaration*: Each assignment and project submission must state which tools were used and for what, or that none were used. Declared use in a permitted component will not by itself have any impact on the marks.
+- *Responsibility*: The submission is your own work for all purposes, including any errors or invented references. You may be asked to explain it. If you cannot, marks may be reduced according to how much you are unable to explain. In group projects, every member must be able to explain their own part and the overall approach.
+- *Violations*: Undeclared use, or use where it is not permitted, will be handled under the Institute's academic integrity policy and the honor code.
+
+** Late submissions
+Late submissions will not be considered towards grades.
+
+** Attendance
+- It is expected that students will attend all the lectures and tutorials. Leave will be granted only in genuine cases with appropriate documentation, when sought ahead of time.
+- Attendance will be recorded in all the sessions and the present percentage will be multiplied to the total marks before calculation of the final marks for grading.
+- For example, if the total marks are 90/100 and the attendance is 85%, the final marks considered for grading will be $90\times 85\% = 76.5/100$.
+
+** Grading
+Following will be the weightage of different components of assessment
+| Component   | Weightage |
+|-------------+-----------|
+| Assignments |       15% |
+| Tutorials   |       25% |
+| Exam 1      |       20% |
+| Exam 2      |       20% |
+| Project     |       20% |
+
+- Assignments and tutorials will be posted in this [[https://drive.google.com/drive/folders/1NvAcHZD4ry_Q6HShCbuJy7iUFx2tylvt?usp=sharing][Google folder]] and must be submitted in handwritten format (graphs/code/etc, if required, may be enclosed as prints).
+
+** Emphasis on self-learning
+It is important to develop the habit of self-learning. A number of reading assignments and self-exercises will be given during the course. These will not be formally graded and it will be expected that students will go through them on a regular basis on their own.
+
+* Project
+Will be discussed in class and updated.
+
+* Calendar (tentative)
+
+#+BEGIN_EXPORT HTML
+<style>
+table {border-collapse: collapse; width: 100%;}
+th, td {border: 1px solid black; padding: 8px; text-align: left;}
+th {background-color: #f2f2f2;}
+</style>
+<table>
+<tr><th>Date</th><th>Lec/Tut</th><th>Activities</th></tr>
+<tr><td>Jan 04, Mon</td><td>L1</td><td>
+Topics
+<ul>
+<li>Introduction</li>
+<li>Discussion on mechanics of solids</li>
+</ul>
+
+</td></tr>
+<tr><td>Jan 06, Wed</td><td>T1</td><td>
+
+</td></tr>
+<tr><td>Jan 07, Thu</td><td>L2</td><td>
+Topics
+<ul>
+<li>Idealization of structural members</li>
+<li>Support reactions</li>
+<li>Stability and determinacy</li>
+</ul>
+
+</td></tr>
+<tr><td>Jan 11, Mon</td><td>L3</td><td>
+Topics
+<ul>
+<li>Principle of virtual work for computing support reactions</li>
+</ul>
+
+</td></tr>
+<tr><td>Jan 13, Wed</td><td>T2</td><td>
+
+</td></tr>
+<tr><td>Jan 14, Thu</td><td></td><td>
+Makar Sankranti
+</td></tr>
+<tr><td>Jan 18, Mon</td><td>L4</td><td>
+Topics
+<ul>
+<li>Analysis of trusses</li>
+</ul>
+
+</td></tr>
+<tr><td>Jan 20, Wed</td><td>T3</td><td>
+
+</td></tr>
+<tr><td>Jan 21, Thu</td><td>L5</td><td>
+Topics
+<ul>
+<li>Analysis of trusses</li>
+</ul>
+
+</td></tr>
+<tr><td>Jan 25, Mon</td><td>L6</td><td>
+Topics
+<ul>
+<li>Internal forces in beams</li>
+<li>Shear force and bending moment diagrams</li>
+</ul>
+
+</td></tr>
+<tr><td>Jan 27, Wed</td><td>T4</td><td>
+
+</td></tr>
+<tr><td>Jan 28, Thu</td><td>L7</td><td>
+Topics
+<ul>
+<li>Deflection of beams by direct integration</li>
+<li>Singularity functions</li>
+</ul>
+
+</td></tr>
+<tr><td>Feb 01, Mon</td><td>L8</td><td>
+Topics
+<ul>
+<li>Moment-area theorems</li>
+</ul>
+
+</td></tr>
+<tr><td>Feb 03, Wed</td><td>T5</td><td>
+
+</td></tr>
+<tr><td>Feb 04, Thu</td><td>L9</td><td>
+Topics
+<ul>
+<li>Moment-area theorems</li>
+</ul>
+
+</td></tr>
+<tr><td>Feb 08, Mon</td><td>L10</td><td>
+Topics
+<ul>
+<li>Conjugate beam method</li>
+</ul>
+
+</td></tr>
+<tr><td>Feb 10, Wed</td><td>T6</td><td>
+
+</td></tr>
+<tr><td>Feb 11, Thu</td><td>L11</td><td>
+Topics
+<ul>
+<li>Energy and complimentary energy</li>
+<li>Castigliano's theorems</li>
+<li>Energy methods</li>
+</ul>
+
+</td></tr>
+<tr><td>Feb 15, Mon</td><td>L12</td><td>
+Topics
+<ul>
+<li>Use of energy methods for structural analysis</li>
+</ul>
+
+</td></tr>
+<tr><td>Feb 17, Wed</td><td>T7</td><td>
+
+</td></tr>
+<tr><td>Feb 18, Thu</td><td>L13</td><td>
+Topics
+<ul>
+<li>Principle of virtual work</li>
+<li>Unit load and unit displacement methods</li>
+</ul>
+
+</td></tr>
+<tr><td>Feb 19, Fri</td><td></td><td>
+to 2027-02-24: Exam 1
+</td></tr>
+<tr><td>Feb 25, Thu</td><td>L14</td><td>
+Topics
+<ul>
+<li>Maxwell's and Betti's theorems</li>
+</ul>
+
+</td></tr>
+<tr><td>Mar 01, Mon</td><td>L15</td><td>
+Topics
+<ul>
+<li>Theorem of three moments</li>
+</ul>
+
+</td></tr>
+<tr><td>Mar 03, Wed</td><td>T8</td><td>
+
+</td></tr>
+<tr><td>Mar 04, Thu</td><td>L16</td><td>
+Topics
+<ul>
+<li>Generalization of force-based methods</li>
+<li>Flexibility matrix</li>
+</ul>
+
+</td></tr>
+<tr><td>Mar 08, Mon</td><td>L17</td><td>
+Topics
+<ul>
+<li>Flexibility matrix, compatibility</li>
+</ul>
+
+</td></tr>
+<tr><td>Mar 10, Wed</td><td></td><td>
+Id-ul-Fitr
+</td></tr>
+<tr><td>Mar 11, Thu</td><td>L18</td><td>
+Topics
+<ul>
+<li>Slope deflection equations</li>
+</ul>
+
+</td></tr>
+<tr><td>Mar 15, Mon</td><td>L19</td><td>
+Topics
+<ul>
+<li>Slope deflection equations</li>
+</ul>
+
+</td></tr>
+<tr><td>Mar 17, Wed</td><td>T9</td><td>
+
+</td></tr>
+<tr><td>Mar 18, Thu</td><td>L20</td><td>
+Topics
+<ul>
+<li>Slope deflection equations</li>
+</ul>
+
+</td></tr>
+<tr><td>Mar 20, Sat</td><td></td><td>
+to 2027-03-28: Mid Semester Recess
+</td></tr>
+<tr><td>Mar 29, Mon</td><td>L21</td><td>
+Topics
+<ul>
+<li>Moment distribution method</li>
+</ul>
+
+</td></tr>
+<tr><td>Mar 31, Wed</td><td>T10</td><td>
+
+</td></tr>
+<tr><td>Apr 01, Thu</td><td>L22</td><td>
+Topics
+<ul>
+<li>Moment distribution method</li>
+</ul>
+
+</td></tr>
+<tr><td>Apr 05, Mon</td><td>L23</td><td>
+Topics
+<ul>
+<li>Moment distribution method</li>
+</ul>
+
+</td></tr>
+<tr><td>Apr 07, Wed</td><td>T11</td><td>
+
+</td></tr>
+<tr><td>Apr 08, Thu</td><td>L24</td><td>
+Topics
+<ul>
+<li>Moment distribution method</li>
+</ul>
+
+</td></tr>
+<tr><td>Apr 12, Mon</td><td>L25</td><td>
+Topics
+<ul>
+<li>Influence line diagrams</li>
+</ul>
+
+</td></tr>
+<tr><td>Apr 14, Wed</td><td>T12</td><td>
+
+</td></tr>
+<tr><td>Apr 15, Thu</td><td>L26</td><td>
+'- Influence line diagrams
+- Muller-Breslau’s principle
+</td></tr>
+<tr><td>Apr 19, Mon</td><td></td><td>
+Mahavir Jayanti
+</td></tr>
+<tr><td>Apr 21, Wed</td><td>T13</td><td>
+
+</td></tr>
+<tr><td>Apr 22, Thu</td><td>L27</td><td>
+Topics
+<ul>
+<li>Cables and arches</li>
+</ul>
+
+</td></tr>
+<tr><td>Apr 23, Fri</td><td></td><td>
+to 2027-04-30: Exam 2
+</td></tr>
+</table>
+#+END_EXPORT
+#+HTML: <small>
+(Last updated: {{{mtime}}})
+#+HTML: </small>
