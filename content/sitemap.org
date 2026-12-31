@@ -12,6 +12,7 @@
 - [[file:308.5_CE615_Spring2023.org][CE 615: Structural Design for Fire - Spring 2023]]
 - [[file:308.5_CE615_Spring2025.org][CE 615: Structural Design for Fire - Spring 2025]]
 - [[file:308.6_CE615_Spring2026.org][CE 615: Structural Design for Fire - Spring 2026]]
+- [[file:308.7_CE615_Spring2027.org][CE 615: Structural Design for Fire - Spring 2027]]
 - [[file:Emacs.org][Emacs Configuration]]
 - [[file:306.2_ES221_Fall2024.org][ES 221: Mechanics of Solids - Fall 2024]]
 - [[file:306.3_ES221_Fall2025.org][ES 221: Mechanics of Solids - Fall 2025]]
