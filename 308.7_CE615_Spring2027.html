@@ -1,0 +1,736 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<!-- 2026-12-31 Thu 05:21 -->
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>CE 615: Structural Design for Fire - Spring 2027</title>
+<meta name="generator" content="Org Mode" />
+<style type="text/css">
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'Javascript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+
+<link rel='stylesheet' href='gs_simple.css' />
+<script type='text/javascript' src='gs_simple.js'></script>
+</head>
+<body>
+<div id="preamble" class="status">
+
+<center>
+<nav>
+<a href="/index.html">Home</a>
+<a href="/research.html">Research</a>
+<a href="/teaching.html">Teaching</a>
+<a href="/students.html">Students</a>
+</nav>
+</center>
+</div>
+<div id="content" class="content">
+<h1 class="title">CE 615: Structural Design for Fire - Spring 2027</h1>
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#org4570980">Basic Information</a></li>
+<li><a href="#org391fdc0">Course objectives, syllabus, books, pre-requisites</a></li>
+<li><a href="#orgf77bbca">Course Policies</a></li>
+<li><a href="#orgcd2127b">Project</a></li>
+<li><a href="#orga77bd49">Calendar (tentative)</a></li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org4570980" class="outline-2">
+<h2 id="org4570980">Basic Information</h2>
+<div class="outline-text-2" id="text-org4570980">
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">Class timings</th>
+<th scope="col" class="org-left">Tuesday and Friday, 8:30 - 9:50</th>
+</tr>
+
+<tr>
+<th scope="col" class="org-left">Class location</th>
+<th scope="col" class="org-left">AB 7/205</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">Instructor</td>
+<td class="org-left">Gaurav Srivastava (gauravs@iitgn.ac.in)</td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td class="org-left">Co-Instructor</td>
+<td class="org-left">Dravesh Yadav (dravesh.yadav@alumni.iitgn.ac.in)</td>
+</tr>
+</tbody>
+</table>
+
+<ul class="org-ul">
+<li>Assignments and tutorials will be posted in this <a href="https://drive.google.com/drive/folders/1gcMUnfTOdvr_NyFcvoyW6jqE1X2ouPFZ?usp=sharing">Google folder</a></li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org391fdc0" class="outline-2">
+<h2 id="org391fdc0">Course objectives, syllabus, books, pre-requisites</h2>
+<div class="outline-text-2" id="text-org391fdc0">
+</div>
+<div id="outline-container-org6a9866f" class="outline-3">
+<h3 id="org6a9866f">Objectives</h3>
+<div class="outline-text-3" id="text-org6a9866f">
+<ul class="org-ul">
+<li>To learn about the effects of fire on reinforced concrete and steel structures.</li>
+<li>To learn about the behavior and characterization of fires of different kinds.</li>
+<li>To be able to design reinforced concrete and steel structures under fire conditions.</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-orgd061729" class="outline-3">
+<h3 id="orgd061729">Syllabus</h3>
+<div class="outline-text-3" id="text-orgd061729">
+<ul class="org-ul">
+<li>Fire characteristics (combustion, ignition, flammability limits, etc.)</li>
+<li>Properties of steel and concrete at high temperatures.</li>
+<li>Heat transfer mechanisms: conduction, convection and radiation. Mathematical modeling of the heat transfer problem.</li>
+<li>Fire as a hazard; development of a fire in the open and in a compartment.</li>
+<li>Stages of a compartment fire: pre-flashover, flashover and post-flashover.</li>
+<li>Characterization of a fire through time-temperature and time-HRR; t<sup>2</sup> fire model.</li>
+<li>Estimation of fire curves through fire load energy density and compartment characteristics. Ventilation factor; fuel vs. ventilation controlled fire.</li>
+<li>Design and parametric fire curves.</li>
+<li>Heat transfer within concrete structures (semi-infinite idealization) and steel structures (lumped capacity idealization).</li>
+<li>Empirical and code-based methods to compute temperature within structural systems.</li>
+<li>Design of steel structures under fire.</li>
+<li>Design of reinforced concrete structures under fire; 500 isotherm method, zone method.</li>
+<li>Equivalent fire severity.</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-orgb9ed664" class="outline-3">
+<h3 id="orgb9ed664">Textbook</h3>
+<div class="outline-text-3" id="text-orgb9ed664">
+<ul class="org-ul">
+<li>Fire-resistant Design of Structures by S. Chandrasekaran and G. Srivastava, CRC Press.</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-orgc772838" class="outline-3">
+<h3 id="orgc772838">Reference Books</h3>
+<div class="outline-text-3" id="text-orgc772838">
+<ul class="org-ul">
+<li>Fundamentals of Heat and Mass Transfer by T.L. Bergman, A.S. Lavine, F.P. Incropera and D.P. Dewitt, John Wiley &amp; Sons.</li>
+<li>An Introduction to Fire Dynamics by D. Drysdale, Wiley.</li>
+<li>Temperature calculation in Fire Safety Engineering by U. Wickstrom, Springer.</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org538fc6a" class="outline-3">
+<h3 id="org538fc6a">Codes and Standards</h3>
+<div class="outline-text-3" id="text-org538fc6a">
+<ul class="org-ul">
+<li>National Building Code (NBC) 2016 of India.</li>
+<li>IS 800 (steel) and IS 456 (reinforced concrete)</li>
+<li>Eurocode EN 1990:2002 (basis of structural design)</li>
+<li>Eurocode EN 1991-1-1 and EN 1991-1-2 (actions)</li>
+<li>Eurocode EN 1992-1-1 and EN 1992-1-2 (reinforced concrete)</li>
+<li>Eurocode EN 1993-1-1 and EN 1993-1-2 (steel)</li>
+<li>Eurocode EN 1996-1-1 and EN 1996-1-2 (masonry)</li>
+</ul>
+</div>
+</div>
+</div>
+<div id="outline-container-orgf77bbca" class="outline-2">
+<h2 id="orgf77bbca">Course Policies</h2>
+<div class="outline-text-2" id="text-orgf77bbca">
+</div>
+<div id="outline-container-orgab4ffd7" class="outline-3">
+<h3 id="orgab4ffd7">Etiquette</h3>
+<div class="outline-text-3" id="text-orgab4ffd7">
+<ul class="org-ul">
+<li>Please be considerate about everyone's time.</li>
+<li>In all emails pertaining to this course, please have "CE615" in the subject line.
+<ul class="org-ul">
+<li>(note that there is no space or hyphen or anything between CE and 615)</li>
+</ul></li>
+</ul>
+</div>
+</div>
+<div id="outline-container-orgf7385e3" class="outline-3">
+<h3 id="orgf7385e3">Cheating and Plagiarism</h3>
+<div class="outline-text-3" id="text-orgf7385e3">
+<p>
+Cheating cases (assignments/codes/exams/project) will be dealt with in accordance with the Institute norms. It is expected that everyone will uphold the honor code.
+</p>
+</div>
+</div>
+<div id="outline-container-orga9310e7" class="outline-3">
+<h3 id="orga9310e7">Use of AI tools</h3>
+<div class="outline-text-3" id="text-orga9310e7">
+<p>
+`AI tools' means generative AI systems that produce or substantially rewrite text, code, solutions or images, including chatbots and code assistants. Basic spelling and grammar checkers are excluded.
+</p>
+
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">Assessment Component</th>
+<th scope="col" class="org-left">AI use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">Assignments</td>
+<td class="org-left">Permitted but discouraged, as they build the skills tested in tutorials and exams</td>
+</tr>
+
+<tr>
+<td class="org-left">Exam 1, Exam 2</td>
+<td class="org-left">Not permitted during the session or exams</td>
+</tr>
+
+<tr>
+<td class="org-left">Project</td>
+<td class="org-left">Permitted and encouraged</td>
+</tr>
+</tbody>
+</table>
+
+<ul class="org-ul">
+<li>AI tools may be used to study and prepare for any component.</li>
+<li><b>Declaration</b>: Each assignment and project submission must state which tools were used and for what, or that none were used. Declared use in a permitted component will not by itself have any impact on the marks.</li>
+<li><b>Responsibility</b>: The submission is your own work for all purposes, including any errors or invented references. You may be asked to explain it. If you cannot, marks may be reduced according to how much you are unable to explain. In group projects, every member must be able to explain their own part and the overall approach.</li>
+<li><b>Violations</b>: Undeclared use, or use where it is not permitted, will be handled under the Institute's academic integrity policy and the honor code.</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org7cb08c4" class="outline-3">
+<h3 id="org7cb08c4">Late submissions</h3>
+<div class="outline-text-3" id="text-org7cb08c4">
+<p>
+Late submissions will not be considered towards grades.
+</p>
+</div>
+</div>
+<div id="outline-container-orgcefe77e" class="outline-3">
+<h3 id="orgcefe77e">Attendance</h3>
+<div class="outline-text-3" id="text-orgcefe77e">
+<ul class="org-ul">
+<li>It is expected that students will attend all the lectures and tutorials. Leave will be granted only in genuine cases with appropriate documentation, when sought ahead of time.</li>
+<li>Attendance will not have any weightage in grading.</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org44a33e0" class="outline-3">
+<h3 id="org44a33e0">Grading</h3>
+<div class="outline-text-3" id="text-org44a33e0">
+<p>
+Following will be the weightage of different components of assessment
+</p>
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">Component</th>
+<th scope="col" class="org-right">Weightage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">Assignments</td>
+<td class="org-right">20%</td>
+</tr>
+
+<tr>
+<td class="org-left">Exam 1</td>
+<td class="org-right">25%</td>
+</tr>
+
+<tr>
+<td class="org-left">Exam 2</td>
+<td class="org-right">25%</td>
+</tr>
+
+<tr>
+<td class="org-left">Project</td>
+<td class="org-right">30%</td>
+</tr>
+</tbody>
+</table>
+
+<ul class="org-ul">
+<li>Assignments and tutorials will be posted in this <a href="https://drive.google.com/drive/folders/1gcMUnfTOdvr_NyFcvoyW6jqE1X2ouPFZ?usp=sharing">Google folder</a> and must be submitted in handwritten format (graphs/code/etc, if required, may be enclosed as prints).</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-orgb04d720" class="outline-3">
+<h3 id="orgb04d720">Emphasis on self-learning</h3>
+<div class="outline-text-3" id="text-orgb04d720">
+<p>
+It is important to develop the habit of self-learning. A number of reading assignments and self-exercises will be given during the course. These will not be formally graded and it will be expected that students will go through them on a regular basis on their own.
+</p>
+</div>
+</div>
+</div>
+<div id="outline-container-orgcd2127b" class="outline-2">
+<h2 id="orgcd2127b">Project</h2>
+<div class="outline-text-2" id="text-orgcd2127b">
+<p>
+Will be discussed in class and updated.
+</p>
+</div>
+</div>
+<div id="outline-container-orga77bd49" class="outline-2">
+<h2 id="orga77bd49">Calendar (tentative)</h2>
+<div class="outline-text-2" id="text-orga77bd49">
+<style>
+table {border-collapse: collapse; width: 100%;}
+th, td {border: 1px solid black; padding: 8px; text-align: left;}
+th {background-color: #f2f2f2;}
+</style>
+<table>
+<tr><th>Date</th><th>Lec/Tut</th><th>Activities</th></tr>
+<tr><td>Jan 05, Tue</td><td>L1</td><td>
+Topics
+<ul>
+<li>Introduction to the course and effects of fire on structures</li>
+</ul>
+
+</td></tr>
+<tr><td>Jan 08, Fri</td><td>L2</td><td>
+Topics
+<ul>
+<li>Combustion, ignition, autoignition, fire triangle and tetrahedron</li>
+<li>Flash point and fire point. Flammability limits, limiting oxygen concentration</li>
+<li>Generalized chemical reaction of combustion</li>
+</ul>
+
+</td></tr>
+<tr><td>Jan 12, Tue</td><td>L3</td><td>
+Topics
+<ul>
+<li>Thermal and mechanical properties of steel at elevated temperatures - codes and standards vs. literature</li>
+<li>Structural vs. reinforcing steel</li>
+</ul>
+
+</td></tr>
+<tr><td>Jan 15, Fri</td><td>L4</td><td>
+Topics
+<ul>
+<li>Thermal and mechanical properties of concrete at elevated temperatures - codes and standards vs. literature</li>
+<li>Normal vs. high strength concrete</li>
+</ul>
+
+</td></tr>
+<tr><td>Jan 19, Tue</td><td>L5</td><td>
+Topics
+<ul>
+<li>Concepts of temperature, heat and flux</li>
+<li>Modes of heat transfer: Fourier's law, Newton's law, Stefan's law</li>
+<li>Transient heat equation and three kinds of boundary conditions</li>
+</ul>
+
+</td></tr>
+<tr><td>Jan 22, Fri</td><td>L6</td><td>
+Topics
+<ul>
+<li>Electrical circuit analogy for heat transfer</li>
+<li>Steady-state head conduction</li>
+</ul>
+
+</td></tr>
+<tr><td>Jan 26, Tue</td><td></td><td>
+Republic Day
+</td></tr>
+<tr><td>Jan 29, Fri</td><td>L7</td><td>
+Topics
+<ul>
+<li>Lumped-capacity idealization and unsteady heat equation</li>
+<li>Consideration with different boundary conditions wrt fire exposure</li>
+</ul>
+
+</td></tr>
+<tr><td>Feb 02, Tue</td><td>L8</td><td>
+Topics
+<ul>
+<li>Boundary conditions in fire protection engineering</li>
+<li>Combined convective-radiative boundary conditions</li>
+<li>Adiabatic surface temperature</li>
+</ul>
+
+</td></tr>
+<tr><td>Feb 05, Fri</td><td>L9</td><td>
+Topics
+<ul>
+<li>Radiative heat transfer</li>
+<li>Stefan's law, model parameters, view factors</li>
+<li>Radiation from smoke and flames. Provisions in the code</li>
+</ul>
+
+</td></tr>
+<tr><td>Feb 09, Tue</td><td>L10</td><td>
+Topics
+<ul>
+<li>Convective heat transfer</li>
+<li>Free/natural vs. forced convection</li>
+<li>Convective heat transfer coefficients</li>
+</ul>
+
+</td></tr>
+<tr><td>Feb 12, Fri</td><td>L11</td><td>
+Topics
+<ul>
+<li>2D heat transfer equation</li>
+<li>Numerical solution of heat equation using finite difference method</li>
+</ul>
+
+</td></tr>
+<tr><td>Feb 16, Tue</td><td>L12</td><td>
+Topics
+<ul>
+<li>2D heat transfer equation</li>
+<li>Numerical solution of heat equation using finite difference method</li>
+</ul>
+
+</td></tr>
+<tr><td>Feb 19, Fri</td><td></td><td>
+to 2027-02-24: Exam 1
+</td></tr>
+<tr><td>Feb 26, Fri</td><td>L13</td><td>
+Topics
+<ul>
+<li>Temperature calculations for steel structures</li>
+<li>Lumped-capacity and detailed calculation approaches</li>
+</ul>
+
+</td></tr>
+<tr><td>Mar 02, Tue</td><td>L14</td><td>
+Topics
+<ul>
+<li>Temperature calculations for steel structures</li>
+<li>Lumped-capacity and detailed calculation approaches</li>
+</ul>
+
+</td></tr>
+<tr><td>Mar 05, Fri</td><td>L15</td><td>
+Topics
+<ul>
+<li>Temperature calculations for concrete structures</li>
+<li>Semi-infinite vs. detailed calculation approaches</li>
+</ul>
+
+</td></tr>
+<tr><td>Mar 09, Tue</td><td>L16</td><td>
+Topics
+<ul>
+<li>Temperature calculations for concrete structures</li>
+<li>Semi-infinite vs. detailed calculation approaches</li>
+</ul>
+
+</td></tr>
+<tr><td>Mar 12, Fri</td><td>L17</td><td>
+Topics
+<ul>
+<li>Stages of compartment fire: Pre-flashover, flashover and post-flashover</li>
+<li>Zone models for pre-flashover stage</li>
+<li>Empirical models to predict flashover</li>
+</ul>
+
+</td></tr>
+<tr><td>Mar 16, Tue</td><td>L18</td><td>
+Topics
+<ul>
+<li>HRR-time models for fire (t^2 model) and their relation with nature of combustibles</li>
+<li>Estimation of fire load energy density</li>
+<li>Parametric time-temperature fire curves</li>
+</ul>
+
+</td></tr>
+<tr><td>Mar 19, Fri</td><td>L19</td><td>
+Topics
+<ul>
+<li>Standard fire models</li>
+<li>Equivalent fire severity</li>
+</ul>
+
+</td></tr>
+<tr><td>Mar 20, Sat</td><td></td><td>
+to 2027-03-28: Mid Semester Recess
+</td></tr>
+<tr><td>Mar 30, Tue</td><td>L20</td><td>
+Topics
+<ul>
+<li>Limit states for design under fire</li>
+<li>Design calculations for steel structures (tension members)</li>
+</ul>
+
+</td></tr>
+<tr><td>Apr 02, Fri</td><td>L21</td><td>
+Topics
+<ul>
+<li>Design calculations for flexural members (steel and concrete)</li>
+</ul>
+
+</td></tr>
+<tr><td>Apr 06, Tue</td><td>L22</td><td>
+Topics
+<ul>
+<li>Design calculations for flexural members (steel and concrete)</li>
+</ul>
+
+</td></tr>
+<tr><td>Apr 09, Fri</td><td>L23</td><td>
+Topics
+<ul>
+<li>Design calculations for compression members (steel and concrete)</li>
+</ul>
+
+</td></tr>
+<tr><td>Apr 13, Tue</td><td>L24</td><td>
+Topics
+<ul>
+<li>Design calculations for compression members (steel and concrete)</li>
+</ul>
+
+</td></tr>
+<tr><td>Apr 16, Fri</td><td>L25</td><td>
+Topics
+<ul>
+<li>Design of fire protection for steel structures</li>
+</ul>
+
+</td></tr>
+<tr><td>Apr 20, Tue</td><td>L26</td><td>
+Topics
+<ul>
+<li>Summary and recap</li>
+</ul>
+
+</td></tr>
+<tr><td>Apr 23, Fri</td><td></td><td>
+to 2027-04-30: Exam 2
+</td></tr>
+</table>
+<small>
+<p>
+(Last updated: 31-December-2026)
+</p>
+</small>
+</div>
+</div>
+</div>
+<div id="postamble" class="status">
+
+<footer>
+Contact:
+<a href='mailto:gauravs@iitgn.ac.in'>gauravs@iitgn.ac.in</a> (Work) |
+<a href='mailto:it.gaurav@gmail.com'>it.gaurav@gmail.com</a> (Personal)
+<br>
+Created completely through <a href='https://www.gnu.org/software/emacs/'>Gnu Emacs</a> and <a href='https://orgmode.org'>Org Mode</a> (<a href='https://github.com/gaurav-iitgn/gaurav-iitgn.github.io'>source code</a>)
+</footer>
+</div>
+</body>
+</html>
