@@ -6,7 +6,7 @@
 Courses taught at IIT Gandhinagar at undergraduate and postgraduate levels.
 ** Active courses
 1. [[./302.5_CE302_Spring2027.org][CE 302: Structural Analysis]] (Spring 2027)
-1. [[./310.1_CE312_Fall2026.org][CE 312: Design of Steel Structures]] (Fall 2026)
+1. [[./308.7_CE615_Spring2027.org][CE 615: Structural Design for Fire]] (Spring 2027)
 ** Past Courses
 1. [[./310.1_CE312_Fall2026.org][CE 312: Design of Steel Structures]] (Fall 2026)
 1. [[./303.9_ES622_Spring2026.org][ES 622: Finite Element Methods]] (Spring 2026)

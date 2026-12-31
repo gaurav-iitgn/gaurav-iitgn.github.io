@@ -1,0 +1,339 @@
+#+TITLE: CE 615: Structural Design for Fire - Spring 2027
+# #+OPTIONS: 
+#+OPTIONS: toc:1
+#+MACRO: mtime (eval (format-time-string "%d-%B-%Y" (nth 5 (file-attributes buffer-file-name))))
+
+* Basic Information
+|----------------+--------------------------------------------------|
+| Class timings  | Tuesday and Friday, 8:30 - 9:50                  |
+| Class location | AB 7/205                                         |
+|----------------+--------------------------------------------------|
+| Instructor     | Gaurav Srivastava (gauravs@iitgn.ac.in)          |
+|----------------+--------------------------------------------------|
+| Co-Instructor  | Dravesh Yadav (dravesh.yadav@alumni.iitgn.ac.in) |
+|----------------+--------------------------------------------------|
+
+- Assignments and tutorials will be posted in this [[https://drive.google.com/drive/folders/1gcMUnfTOdvr_NyFcvoyW6jqE1X2ouPFZ?usp=sharing][Google folder]]
+
+* Course objectives, syllabus, books, pre-requisites
+** Objectives
+- To learn about the effects of fire on reinforced concrete and steel structures.
+- To learn about the behavior and characterization of fires of different kinds.
+- To be able to design reinforced concrete and steel structures under fire conditions.
+	
+** Syllabus
+- Fire characteristics (combustion, ignition, flammability limits, etc.)
+- Properties of steel and concrete at high temperatures.
+- Heat transfer mechanisms: conduction, convection and radiation. Mathematical modeling of the heat transfer problem.
+- Fire as a hazard; development of a fire in the open and in a compartment.
+- Stages of a compartment fire: pre-flashover, flashover and post-flashover.
+- Characterization of a fire through time-temperature and time-HRR; t^2 fire model.
+- Estimation of fire curves through fire load energy density and compartment characteristics. Ventilation factor; fuel vs. ventilation controlled fire.
+- Design and parametric fire curves.
+- Heat transfer within concrete structures (semi-infinite idealization) and steel structures (lumped capacity idealization).
+- Empirical and code-based methods to compute temperature within structural systems.
+- Design of steel structures under fire.
+- Design of reinforced concrete structures under fire; 500 isotherm method, zone method.
+- Equivalent fire severity.
+		
+** Textbook
+- Fire-resistant Design of Structures by S. Chandrasekaran and G. Srivastava, CRC Press.
+# comment
+	
+** Reference Books
+- Fundamentals of Heat and Mass Transfer by T.L. Bergman, A.S. Lavine, F.P. Incropera and D.P. Dewitt, John Wiley & Sons.
+- An Introduction to Fire Dynamics by D. Drysdale, Wiley.
+- Temperature calculation in Fire Safety Engineering by U. Wickstrom, Springer.
+  
+** Codes and Standards
+- National Building Code (NBC) 2016 of India.
+- IS 800 (steel) and IS 456 (reinforced concrete)
+- Eurocode EN 1990:2002 (basis of structural design)
+- Eurocode EN 1991-1-1 and EN 1991-1-2 (actions)
+- Eurocode EN 1992-1-1 and EN 1992-1-2 (reinforced concrete)
+- Eurocode EN 1993-1-1 and EN 1993-1-2 (steel)
+- Eurocode EN 1996-1-1 and EN 1996-1-2 (masonry)
+
+
+* Course Policies
+** Etiquette
+- Please be considerate about everyone's time.
+- In all emails pertaining to this course, please have "CE615" in the subject line.
+	- (note that there is no space or hyphen or anything between CE and 615)
+
+** Cheating and Plagiarism
+Cheating cases (assignments/codes/exams/project) will be dealt with in accordance with the Institute norms. It is expected that everyone will uphold the honor code.
+
+** Use of AI tools
+`AI tools' means generative AI systems that produce or substantially rewrite text, code, solutions or images, including chatbots and code assistants. Basic spelling and grammar checkers are excluded.
+
+| Assessment Component | AI use                                                                            |
+|----------------------+-----------------------------------------------------------------------------------|
+| Assignments          | Permitted but discouraged, as they build the skills tested in tutorials and exams |
+| Exam 1, Exam 2       | Not permitted during the session or exams                                         |
+| Project              | Permitted and encouraged                                                          |
+
+- AI tools may be used to study and prepare for any component.
+- *Declaration*: Each assignment and project submission must state which tools were used and for what, or that none were used. Declared use in a permitted component will not by itself have any impact on the marks.
+- *Responsibility*: The submission is your own work for all purposes, including any errors or invented references. You may be asked to explain it. If you cannot, marks may be reduced according to how much you are unable to explain. In group projects, every member must be able to explain their own part and the overall approach.
+- *Violations*: Undeclared use, or use where it is not permitted, will be handled under the Institute's academic integrity policy and the honor code.
+
+** Late submissions
+Late submissions will not be considered towards grades.
+
+** Attendance
+- It is expected that students will attend all the lectures and tutorials. Leave will be granted only in genuine cases with appropriate documentation, when sought ahead of time.
+- Attendance will not have any weightage in grading.
+
+** Grading
+Following will be the weightage of different components of assessment
+| Component   | Weightage |
+|-------------+-----------|
+| Assignments |       20% |
+| Exam 1      |       25% |
+| Exam 2      |       25% |
+| Project     |       30% |
+
+- Assignments and tutorials will be posted in this [[https://drive.google.com/drive/folders/1gcMUnfTOdvr_NyFcvoyW6jqE1X2ouPFZ?usp=sharing][Google folder]] and must be submitted in handwritten format (graphs/code/etc, if required, may be enclosed as prints).
+
+** Emphasis on self-learning
+It is important to develop the habit of self-learning. A number of reading assignments and self-exercises will be given during the course. These will not be formally graded and it will be expected that students will go through them on a regular basis on their own.
+
+* Project
+Will be discussed in class and updated.
+
+* Calendar (tentative)
+
+#+BEGIN_EXPORT HTML
+<style>
+table {border-collapse: collapse; width: 100%;}
+th, td {border: 1px solid black; padding: 8px; text-align: left;}
+th {background-color: #f2f2f2;}
+</style>
+<table>
+<tr><th>Date</th><th>Lec/Tut</th><th>Activities</th></tr>
+<tr><td>Jan 05, Tue</td><td>L1</td><td>
+Topics
+<ul>
+<li>Introduction to the course and effects of fire on structures</li>
+</ul>
+
+</td></tr>
+<tr><td>Jan 08, Fri</td><td>L2</td><td>
+Topics
+<ul>
+<li>Combustion, ignition, autoignition, fire triangle and tetrahedron</li>
+<li>Flash point and fire point. Flammability limits, limiting oxygen concentration</li>
+<li>Generalized chemical reaction of combustion</li>
+</ul>
+
+</td></tr>
+<tr><td>Jan 12, Tue</td><td>L3</td><td>
+Topics
+<ul>
+<li>Thermal and mechanical properties of steel at elevated temperatures - codes and standards vs. literature</li>
+<li>Structural vs. reinforcing steel</li>
+</ul>
+
+</td></tr>
+<tr><td>Jan 15, Fri</td><td>L4</td><td>
+Topics
+<ul>
+<li>Thermal and mechanical properties of concrete at elevated temperatures - codes and standards vs. literature</li>
+<li>Normal vs. high strength concrete</li>
+</ul>
+
+</td></tr>
+<tr><td>Jan 19, Tue</td><td>L5</td><td>
+Topics
+<ul>
+<li>Concepts of temperature, heat and flux</li>
+<li>Modes of heat transfer: Fourier's law, Newton's law, Stefan's law</li>
+<li>Transient heat equation and three kinds of boundary conditions</li>
+</ul>
+
+</td></tr>
+<tr><td>Jan 22, Fri</td><td>L6</td><td>
+Topics
+<ul>
+<li>Electrical circuit analogy for heat transfer</li>
+<li>Steady-state head conduction</li>
+</ul>
+
+</td></tr>
+<tr><td>Jan 26, Tue</td><td></td><td>
+Republic Day
+</td></tr>
+<tr><td>Jan 29, Fri</td><td>L7</td><td>
+Topics
+<ul>
+<li>Lumped-capacity idealization and unsteady heat equation</li>
+<li>Consideration with different boundary conditions wrt fire exposure</li>
+</ul>
+
+</td></tr>
+<tr><td>Feb 02, Tue</td><td>L8</td><td>
+Topics
+<ul>
+<li>Boundary conditions in fire protection engineering</li>
+<li>Combined convective-radiative boundary conditions</li>
+<li>Adiabatic surface temperature</li>
+</ul>
+
+</td></tr>
+<tr><td>Feb 05, Fri</td><td>L9</td><td>
+Topics
+<ul>
+<li>Radiative heat transfer</li>
+<li>Stefan's law, model parameters, view factors</li>
+<li>Radiation from smoke and flames. Provisions in the code</li>
+</ul>
+
+</td></tr>
+<tr><td>Feb 09, Tue</td><td>L10</td><td>
+Topics
+<ul>
+<li>Convective heat transfer</li>
+<li>Free/natural vs. forced convection</li>
+<li>Convective heat transfer coefficients</li>
+</ul>
+
+</td></tr>
+<tr><td>Feb 12, Fri</td><td>L11</td><td>
+Topics
+<ul>
+<li>2D heat transfer equation</li>
+<li>Numerical solution of heat equation using finite difference method</li>
+</ul>
+
+</td></tr>
+<tr><td>Feb 16, Tue</td><td>L12</td><td>
+Topics
+<ul>
+<li>2D heat transfer equation</li>
+<li>Numerical solution of heat equation using finite difference method</li>
+</ul>
+
+</td></tr>
+<tr><td>Feb 19, Fri</td><td></td><td>
+to 2027-02-24: Exam 1
+</td></tr>
+<tr><td>Feb 26, Fri</td><td>L13</td><td>
+Topics
+<ul>
+<li>Temperature calculations for steel structures</li>
+<li>Lumped-capacity and detailed calculation approaches</li>
+</ul>
+
+</td></tr>
+<tr><td>Mar 02, Tue</td><td>L14</td><td>
+Topics
+<ul>
+<li>Temperature calculations for steel structures</li>
+<li>Lumped-capacity and detailed calculation approaches</li>
+</ul>
+
+</td></tr>
+<tr><td>Mar 05, Fri</td><td>L15</td><td>
+Topics
+<ul>
+<li>Temperature calculations for concrete structures</li>
+<li>Semi-infinite vs. detailed calculation approaches</li>
+</ul>
+
+</td></tr>
+<tr><td>Mar 09, Tue</td><td>L16</td><td>
+Topics
+<ul>
+<li>Temperature calculations for concrete structures</li>
+<li>Semi-infinite vs. detailed calculation approaches</li>
+</ul>
+
+</td></tr>
+<tr><td>Mar 12, Fri</td><td>L17</td><td>
+Topics
+<ul>
+<li>Stages of compartment fire: Pre-flashover, flashover and post-flashover</li>
+<li>Zone models for pre-flashover stage</li>
+<li>Empirical models to predict flashover</li>
+</ul>
+
+</td></tr>
+<tr><td>Mar 16, Tue</td><td>L18</td><td>
+Topics
+<ul>
+<li>HRR-time models for fire (t^2 model) and their relation with nature of combustibles</li>
+<li>Estimation of fire load energy density</li>
+<li>Parametric time-temperature fire curves</li>
+</ul>
+
+</td></tr>
+<tr><td>Mar 19, Fri</td><td>L19</td><td>
+Topics
+<ul>
+<li>Standard fire models</li>
+<li>Equivalent fire severity</li>
+</ul>
+
+</td></tr>
+<tr><td>Mar 20, Sat</td><td></td><td>
+to 2027-03-28: Mid Semester Recess
+</td></tr>
+<tr><td>Mar 30, Tue</td><td>L20</td><td>
+Topics
+<ul>
+<li>Limit states for design under fire</li>
+<li>Design calculations for steel structures (tension members)</li>
+</ul>
+
+</td></tr>
+<tr><td>Apr 02, Fri</td><td>L21</td><td>
+Topics
+<ul>
+<li>Design calculations for flexural members (steel and concrete)</li>
+</ul>
+
+</td></tr>
+<tr><td>Apr 06, Tue</td><td>L22</td><td>
+Topics
+<ul>
+<li>Design calculations for flexural members (steel and concrete)</li>
+</ul>
+
+</td></tr>
+<tr><td>Apr 09, Fri</td><td>L23</td><td>
+Topics
+<ul>
+<li>Design calculations for compression members (steel and concrete)</li>
+</ul>
+
+</td></tr>
+<tr><td>Apr 13, Tue</td><td>L24</td><td>
+Topics
+<ul>
+<li>Design calculations for compression members (steel and concrete)</li>
+</ul>
+
+</td></tr>
+<tr><td>Apr 16, Fri</td><td>L25</td><td>
+Topics
+<ul>
+<li>Design of fire protection for steel structures</li>
+</ul>
+
+</td></tr>
+<tr><td>Apr 20, Tue</td><td>L26</td><td>
+Topics
+<ul>
+<li>Summary and recap</li>
+</ul>
+
+</td></tr>
+<tr><td>Apr 23, Fri</td><td></td><td>
+to 2027-04-30: Exam 2
+</td></tr>
+</table>
+#+END_EXPORT
+#+HTML: <small>
+(Last updated: {{{mtime}}})
+#+HTML: </small>
