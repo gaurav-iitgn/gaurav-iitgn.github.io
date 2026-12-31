@@ -3,7 +3,7 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2026-12-31 Thu 05:21 -->
+<!-- 2026-12-31 Thu 05:23 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Emacs Configuration</title>
@@ -214,100 +214,100 @@
 <h2>Table of Contents</h2>
 <div id="text-table-of-contents" role="doc-toc">
 <ul>
-<li><a href="#orgd352d20">Startup Performance</a></li>
-<li><a href="#org58970b5">Native Compilation</a></li>
-<li><a href="#org6dbeca0">System Settings</a></li>
-<li><a href="#orgba84772">Package Management</a>
+<li><a href="#org893b5d1">Startup Performance</a></li>
+<li><a href="#orgbb7641b">Native Compilation</a></li>
+<li><a href="#org5c0a58c">System Settings</a></li>
+<li><a href="#org93f9ca7">Package Management</a>
 <ul>
-<li><a href="#orgea002ee">straight.el</a></li>
+<li><a href="#org85049fc">straight.el</a></li>
 </ul>
 </li>
-<li><a href="#org25b6893">Keep .emacs.d Clean</a></li>
-<li><a href="#orgc3ed2f2">Update Load Path</a></li>
-<li><a href="#orgf243db2">Default Coding System</a></li>
-<li><a href="#org09185d3">Server Mode</a></li>
-<li><a href="#orgd5b451d">Desktop Environment</a></li>
-<li><a href="#org89d3599">Keyboard Bindings</a>
+<li><a href="#orgeaf182c">Keep .emacs.d Clean</a></li>
+<li><a href="#orge084ecb">Update Load Path</a></li>
+<li><a href="#orgaf92516">Default Coding System</a></li>
+<li><a href="#org662b4c5">Server Mode</a></li>
+<li><a href="#orge135f05">Desktop Environment</a></li>
+<li><a href="#org3c8293e">Keyboard Bindings</a>
 <ul>
-<li><a href="#orgfa3e687">ESC Cancels All</a></li>
-<li><a href="#org0fabc73">Rebind C-u</a></li>
-<li><a href="#orgba5514d">Let's Be Evil</a></li>
-<li><a href="#org624bb10">Keybinding Panel (which-key)</a></li>
-<li><a href="#orgc085f3f">Simplify Leader Bindings (general.el)</a></li>
+<li><a href="#org34cc458">ESC Cancels All</a></li>
+<li><a href="#org8fcb7c9">Rebind C-u</a></li>
+<li><a href="#orge781fd1">Let's Be Evil</a></li>
+<li><a href="#org278ca5e">Keybinding Panel (which-key)</a></li>
+<li><a href="#orgd726679">Simplify Leader Bindings (general.el)</a></li>
 </ul>
 </li>
-<li><a href="#org90ce060">General Configuration</a>
+<li><a href="#org1a5f5ae">General Configuration</a>
 <ul>
-<li><a href="#org04bd541">User Interface</a></li>
-<li><a href="#orgcca847f">Theme</a></li>
-<li><a href="#org3fa748c">Font</a>
+<li><a href="#org2da1b11">User Interface</a></li>
+<li><a href="#org4512333">Theme</a></li>
+<li><a href="#org115af1e">Font</a>
 <ul>
-<li><a href="#orgc8b3d88">Set the font</a></li>
-<li><a href="#org1f6be60">Enable proper Unicode glyph support</a></li>
-<li><a href="#orgbdf71a4">Emojis in buffers</a></li>
+<li><a href="#orge7d7689">Set the font</a></li>
+<li><a href="#orgcac3c07">Enable proper Unicode glyph support</a></li>
+<li><a href="#org8e4ef8b">Emojis in buffers</a></li>
 </ul>
 </li>
-<li><a href="#orga9a06da">Mode Line</a>
+<li><a href="#orgdf47ec3">Mode Line</a>
 <ul>
-<li><a href="#org82ccd2d">Basic Customization</a></li>
-<li><a href="#orge3132e2">Enable Mode Diminishing</a></li>
-<li><a href="#org720cbf5">Smart Mode Line</a></li>
-<li><a href="#orgc52e962">Doom Modeline</a></li>
+<li><a href="#org8cc3018">Basic Customization</a></li>
+<li><a href="#orgec7a59c">Enable Mode Diminishing</a></li>
+<li><a href="#org46ea46a">Smart Mode Line</a></li>
+<li><a href="#org6f6d280">Doom Modeline</a></li>
 </ul>
 </li>
-<li><a href="#orgcf7e40d">Workspaces</a></li>
-<li><a href="#org0372da0">Notifications</a></li>
-<li><a href="#org7146b7f">Auto-Saving Changed Files</a></li>
-<li><a href="#orge1f7c50">Auto-Reverting Changed Files</a></li>
-<li><a href="#org05ab54d">UI Toggles</a></li>
-<li><a href="#org303d90f">Highlight Matching Braces</a></li>
-<li><a href="#org3f7fb19">Displaying World Time</a></li>
-<li><a href="#org9c36482">Pinentry</a></li>
-<li><a href="#org6cb4e22">TRAMP</a></li>
-<li><a href="#org56b87bc">Emacs as External Editor</a></li>
+<li><a href="#org020daf1">Workspaces</a></li>
+<li><a href="#org7edf606">Notifications</a></li>
+<li><a href="#org2250001">Auto-Saving Changed Files</a></li>
+<li><a href="#org253db42">Auto-Reverting Changed Files</a></li>
+<li><a href="#orgb33722e">UI Toggles</a></li>
+<li><a href="#orgc7460af">Highlight Matching Braces</a></li>
+<li><a href="#org861a977">Displaying World Time</a></li>
+<li><a href="#orgf76c365">Pinentry</a></li>
+<li><a href="#org20f27dd">TRAMP</a></li>
+<li><a href="#orgf1c4e9f">Emacs as External Editor</a></li>
 </ul>
 </li>
-<li><a href="#org061473e">Editing Configuration</a>
+<li><a href="#org6079031">Editing Configuration</a>
 <ul>
-<li><a href="#org9d11453">Tab Widths</a></li>
-<li><a href="#org3139e37">Use spaces instead of tabs for indentation</a></li>
-<li><a href="#orge40e44f">Commenting Lines</a></li>
-<li><a href="#org40be548">Automatically clean whitespace</a></li>
-<li><a href="#org4293a57">Use Parinfer for Lispy languages</a></li>
-<li><a href="#orgcf9e7d4">Origami.el for Folding</a></li>
+<li><a href="#orgc3c5a24">Tab Widths</a></li>
+<li><a href="#org9acbf30">Use spaces instead of tabs for indentation</a></li>
+<li><a href="#orgbb4353e">Commenting Lines</a></li>
+<li><a href="#org9323d5e">Automatically clean whitespace</a></li>
+<li><a href="#org7c8b49a">Use Parinfer for Lispy languages</a></li>
+<li><a href="#orgba21deb">Origami.el for Folding</a></li>
 </ul>
 </li>
-<li><a href="#orgc349cbf">Configuration Files</a>
+<li><a href="#orgfb9dca6">Configuration Files</a>
 <ul>
-<li><a href="#org5a18b79">Configuration file management with dotcrafter.el</a></li>
-<li><a href="#orga568f2d">Helpers</a></li>
-<li><a href="#org5176d22">Bindings</a></li>
+<li><a href="#org8cd7769">Configuration file management with dotcrafter.el</a></li>
+<li><a href="#orga34dad1">Helpers</a></li>
+<li><a href="#orgd9b6eee">Bindings</a></li>
 </ul>
 </li>
-<li><a href="#org2a23ae7">Stateful Keymaps with Hydra</a></li>
-<li><a href="#orgb8e8463">Completion System</a>
+<li><a href="#org7781233">Stateful Keymaps with Hydra</a></li>
+<li><a href="#org46fbb86">Completion System</a>
 <ul>
-<li><a href="#orgf6dc470">Preserve Minibuffer History with savehist-mode</a></li>
-<li><a href="#orga721f9c">Completions with Vertico</a></li>
-<li><a href="#orga5eb5aa">Completions in Regions with Corfu</a></li>
-<li><a href="#org06b4d08">Improved Candidate Filtering with Orderless</a></li>
-<li><a href="#orgd6dc193">Consult Commands</a></li>
-<li><a href="#org9209e41">Switching Directories with consult-dir</a></li>
-<li><a href="#org04f5431">Completion Annotations with Marginalia</a></li>
-<li><a href="#org5df7a4a">Completion Actions with Embark</a></li>
-<li><a href="#org83ba610">Launching apps</a></li>
+<li><a href="#org8f53069">Preserve Minibuffer History with savehist-mode</a></li>
+<li><a href="#orgee7f79e">Completions with Vertico</a></li>
+<li><a href="#org2808c8e">Completions in Regions with Corfu</a></li>
+<li><a href="#org48f7e3e">Improved Candidate Filtering with Orderless</a></li>
+<li><a href="#org9997a2c">Consult Commands</a></li>
+<li><a href="#org83a3d58">Switching Directories with consult-dir</a></li>
+<li><a href="#org7238a2d">Completion Annotations with Marginalia</a></li>
+<li><a href="#org2d4fc1c">Completion Actions with Embark</a></li>
+<li><a href="#org2e2f256">Launching apps</a></li>
 </ul>
 </li>
-<li><a href="#org4cdbc5e">Jumping with Avy</a></li>
+<li><a href="#org1b5c62d">Jumping with Avy</a></li>
 </ul>
 </div>
 </div>
 <p>
 This is an ongoing evolution of my original Emacs configuration files, inspired by a bunch of resources I've found online.
 </p>
-<div id="outline-container-orgd352d20" class="outline-2">
-<h2 id="orgd352d20">Startup Performance</h2>
-<div class="outline-text-2" id="text-orgd352d20">
+<div id="outline-container-org893b5d1" class="outline-2">
+<h2 id="org893b5d1">Startup Performance</h2>
+<div class="outline-text-2" id="text-org893b5d1">
 <p>
 Make startup faster by reducing the frequency of garbage collection and then use a hook to measure Emacs startup time.
 </p>
@@ -336,9 +336,9 @@ Also, turn on <code>lexical-binding</code> for the init file!
 </div>
 </div>
 </div>
-<div id="outline-container-org58970b5" class="outline-2">
-<h2 id="org58970b5">Native Compilation</h2>
-<div class="outline-text-2" id="text-org58970b5">
+<div id="outline-container-orgbb7641b" class="outline-2">
+<h2 id="orgbb7641b">Native Compilation</h2>
+<div class="outline-text-2" id="text-orgbb7641b">
 <p>
 I've started experimenting with the <code>native-comp</code> branch of Emacs for increased performance.  Here are some settings to tweak the behavior slightly:
 </p>
@@ -355,9 +355,9 @@ I've started experimenting with the <code>native-comp</code> branch of Emacs for
 </div>
 </div>
 </div>
-<div id="outline-container-org6dbeca0" class="outline-2">
-<h2 id="org6dbeca0">System Settings</h2>
-<div class="outline-text-2" id="text-org6dbeca0">
+<div id="outline-container-org5c0a58c" class="outline-2">
+<h2 id="org5c0a58c">System Settings</h2>
+<div class="outline-text-2" id="text-org5c0a58c">
 <p>
 Some parts of the configuration require knowledge of whether Emacs is running on a Guix system or in Termux on Android.  Also load system-specific settings from <code>per-system-settings.el</code>.
 </p>
@@ -382,9 +382,9 @@ Some parts of the configuration require knowledge of whether Emacs is running on
 </div>
 </div>
 </div>
-<div id="outline-container-orgba84772" class="outline-2">
-<h2 id="orgba84772">Package Management</h2>
-<div class="outline-text-2" id="text-orgba84772">
+<div id="outline-container-org93f9ca7" class="outline-2">
+<h2 id="org93f9ca7">Package Management</h2>
+<div class="outline-text-2" id="text-org93f9ca7">
 <p>
 Set up ELPA, MELPA, and Org package repositories and load <code>use-package</code> to manage package configuration.
 </p>
@@ -437,9 +437,9 @@ Set up ELPA, MELPA, and Org package repositories and load <code>use-package</cod
 </pre>
 </div>
 </div>
-<div id="outline-container-orgea002ee" class="outline-3">
-<h3 id="orgea002ee">straight.el</h3>
-<div class="outline-text-3" id="text-orgea002ee">
+<div id="outline-container-org85049fc" class="outline-3">
+<h3 id="org85049fc">straight.el</h3>
+<div class="outline-text-3" id="text-org85049fc">
 <p>
 Trying out <code>straight.el</code> for package management.  So far so good!
 </p>
@@ -477,9 +477,9 @@ Sometimes it's good to clean up unused repositories if I've removed packages fro
 </div>
 </div>
 </div>
-<div id="outline-container-org25b6893" class="outline-2">
-<h2 id="org25b6893">Keep .emacs.d Clean</h2>
-<div class="outline-text-2" id="text-org25b6893">
+<div id="outline-container-orgeaf182c" class="outline-2">
+<h2 id="orgeaf182c">Keep .emacs.d Clean</h2>
+<div class="outline-text-2" id="text-orgeaf182c">
 <p>
 I don't want a bunch of transient files showing up as untracked in the Git repo so I move them all to another location.
 </p>
@@ -515,9 +515,9 @@ I don't want a bunch of transient files showing up as untracked in the Git repo 
 </div>
 </div>
 </div>
-<div id="outline-container-orgc3ed2f2" class="outline-2">
-<h2 id="orgc3ed2f2">Update Load Path</h2>
-<div class="outline-text-2" id="text-orgc3ed2f2">
+<div id="outline-container-orge084ecb" class="outline-2">
+<h2 id="orge084ecb">Update Load Path</h2>
+<div class="outline-text-2" id="text-orge084ecb">
 <p>
 I've got a folder of custom Emacs Lisp libraries which must be added to the load path.
 </p>
@@ -531,9 +531,9 @@ I've got a folder of custom Emacs Lisp libraries which must be added to the load
 </div>
 </div>
 </div>
-<div id="outline-container-orgf243db2" class="outline-2">
-<h2 id="orgf243db2">Default Coding System</h2>
-<div class="outline-text-2" id="text-orgf243db2">
+<div id="outline-container-orgaf92516" class="outline-2">
+<h2 id="orgaf92516">Default Coding System</h2>
+<div class="outline-text-2" id="text-orgaf92516">
 <p>
 Avoid constant errors on Windows about the coding system by setting the default to UTF-8.
 </p>
@@ -546,9 +546,9 @@ Avoid constant errors on Windows about the coding system by setting the default 
 </div>
 </div>
 </div>
-<div id="outline-container-org09185d3" class="outline-2">
-<h2 id="org09185d3">Server Mode</h2>
-<div class="outline-text-2" id="text-org09185d3">
+<div id="outline-container-org662b4c5" class="outline-2">
+<h2 id="org662b4c5">Server Mode</h2>
+<div class="outline-text-2" id="text-org662b4c5">
 <p>
 Start the Emacs server from this instance so that all <code>emacsclient</code> calls are routed here.
 </p>
@@ -561,9 +561,9 @@ Start the Emacs server from this instance so that all <code>emacsclient</code> c
 </div>
 </div>
 </div>
-<div id="outline-container-orgd5b451d" class="outline-2">
-<h2 id="orgd5b451d">Desktop Environment</h2>
-<div class="outline-text-2" id="text-orgd5b451d">
+<div id="outline-container-orge135f05" class="outline-2">
+<h2 id="orge135f05">Desktop Environment</h2>
+<div class="outline-text-2" id="text-orge135f05">
 <p>
 Load up the desktop environment if on a machine that supports it and the <code>--use-exwm</code> argument was passed to Emacs on startup.  Desktop environment and window management code can be found in Desktop.org.
 </p>
@@ -598,13 +598,13 @@ Despite the code being in Desktop.org, include the emacs packages for the deskto
 </div>
 </div>
 </div>
-<div id="outline-container-org89d3599" class="outline-2">
-<h2 id="org89d3599">Keyboard Bindings</h2>
-<div class="outline-text-2" id="text-org89d3599">
+<div id="outline-container-org3c8293e" class="outline-2">
+<h2 id="org3c8293e">Keyboard Bindings</h2>
+<div class="outline-text-2" id="text-org3c8293e">
 </div>
-<div id="outline-container-orgfa3e687" class="outline-3">
-<h3 id="orgfa3e687">ESC Cancels All</h3>
-<div class="outline-text-3" id="text-orgfa3e687">
+<div id="outline-container-org34cc458" class="outline-3">
+<h3 id="org34cc458">ESC Cancels All</h3>
+<div class="outline-text-3" id="text-org34cc458">
 <div class="org-src-container">
 <pre class="src src-emacs-lisp">
 (global-set-key (kbd <span style="font-style: italic;">"&lt;escape&gt;"</span>) 'keyboard-escape-quit)
@@ -613,9 +613,9 @@ Despite the code being in Desktop.org, include the emacs packages for the deskto
 </div>
 </div>
 </div>
-<div id="outline-container-org0fabc73" class="outline-3">
-<h3 id="org0fabc73">Rebind C-u</h3>
-<div class="outline-text-3" id="text-org0fabc73">
+<div id="outline-container-org8fcb7c9" class="outline-3">
+<h3 id="org8fcb7c9">Rebind C-u</h3>
+<div class="outline-text-3" id="text-org8fcb7c9">
 <p>
 Since I let <code>evil-mode</code> take over <code>C-u</code> for buffer scrolling, I need to re-bind the <code>universal-argument</code> command to another key sequence.  I'm choosing <code>C-M-u</code> for this purpose.
 </p>
@@ -628,9 +628,9 @@ Since I let <code>evil-mode</code> take over <code>C-u</code> for buffer scrolli
 </div>
 </div>
 </div>
-<div id="outline-container-orgba5514d" class="outline-3">
-<h3 id="orgba5514d">Let's Be Evil</h3>
-<div class="outline-text-3" id="text-orgba5514d">
+<div id="outline-container-orge781fd1" class="outline-3">
+<h3 id="orge781fd1">Let's Be Evil</h3>
+<div class="outline-text-3" id="text-orge781fd1">
 <p>
 Some tips can be found here:
 </p>
@@ -722,9 +722,9 @@ Some tips can be found here:
 </div>
 </div>
 </div>
-<div id="outline-container-org624bb10" class="outline-3">
-<h3 id="org624bb10">Keybinding Panel (which-key)</h3>
-<div class="outline-text-3" id="text-org624bb10">
+<div id="outline-container-org278ca5e" class="outline-3">
+<h3 id="org278ca5e">Keybinding Panel (which-key)</h3>
+<div class="outline-text-3" id="text-org278ca5e">
 <p>
 <a href="https://github.com/justbur/emacs-which-key">which-key</a> is great for getting an overview of what keybindings are available
 based on the prefix keys you entered.  Learned about this one from Spacemacs.
@@ -753,9 +753,9 @@ based on the prefix keys you entered.  Learned about this one from Spacemacs.
 </div>
 </div>
 </div>
-<div id="outline-container-orgc085f3f" class="outline-3">
-<h3 id="orgc085f3f">Simplify Leader Bindings (general.el)</h3>
-<div class="outline-text-3" id="text-orgc085f3f">
+<div id="outline-container-orgd726679" class="outline-3">
+<h3 id="orgd726679">Simplify Leader Bindings (general.el)</h3>
+<div class="outline-text-3" id="text-orgd726679">
 <p>
 <a href="https://github.com/noctuid/general.el">general.el</a> is a fantastic library for defining prefixed keybindings, especially
 in conjunction with Evil modes.
@@ -791,13 +791,13 @@ in conjunction with Evil modes.
 </div>
 </div>
 </div>
-<div id="outline-container-org90ce060" class="outline-2">
-<h2 id="org90ce060">General Configuration</h2>
-<div class="outline-text-2" id="text-org90ce060">
+<div id="outline-container-org1a5f5ae" class="outline-2">
+<h2 id="org1a5f5ae">General Configuration</h2>
+<div class="outline-text-2" id="text-org1a5f5ae">
 </div>
-<div id="outline-container-org04bd541" class="outline-3">
-<h3 id="org04bd541">User Interface</h3>
-<div class="outline-text-3" id="text-org04bd541">
+<div id="outline-container-org2da1b11" class="outline-3">
+<h3 id="org2da1b11">User Interface</h3>
+<div class="outline-text-3" id="text-org2da1b11">
 <p>
 Clean up Emacs' user interface, make it more minimal.
 </p>
@@ -907,9 +907,9 @@ Don't warn when advice is added for functions
 </div>
 </div>
 </div>
-<div id="outline-container-orgcca847f" class="outline-3">
-<h3 id="orgcca847f">Theme</h3>
-<div class="outline-text-3" id="text-orgcca847f">
+<div id="outline-container-org4512333" class="outline-3">
+<h3 id="org4512333">Theme</h3>
+<div class="outline-text-3" id="text-org4512333">
 <p>
 These days I bounce around between themes included with <a href="https://github.com/hlissner/emacs-doom-themes">DOOM Themes</a> since they're well-designed and integrate with a lot of Emacs packages.
 </p>
@@ -951,13 +951,13 @@ Alternate themes:
 </div>
 </div>
 </div>
-<div id="outline-container-org3fa748c" class="outline-3">
-<h3 id="org3fa748c">Font</h3>
-<div class="outline-text-3" id="text-org3fa748c">
+<div id="outline-container-org115af1e" class="outline-3">
+<h3 id="org115af1e">Font</h3>
+<div class="outline-text-3" id="text-org115af1e">
 </div>
-<div id="outline-container-orgc8b3d88" class="outline-4">
-<h4 id="orgc8b3d88">Set the font</h4>
-<div class="outline-text-4" id="text-orgc8b3d88">
+<div id="outline-container-orge7d7689" class="outline-4">
+<h4 id="orge7d7689">Set the font</h4>
+<div class="outline-text-4" id="text-orge7d7689">
 <p>
 Different platforms need different default font sizes, and <a href="https://mozilla.github.io/Fira/">Fira Mono</a> is currently my favorite face.
 </p>
@@ -990,9 +990,9 @@ Different platforms need different default font sizes, and <a href="https://mozi
 </div>
 </div>
 </div>
-<div id="outline-container-org1f6be60" class="outline-4">
-<h4 id="org1f6be60">Enable proper Unicode glyph support</h4>
-<div class="outline-text-4" id="text-org1f6be60">
+<div id="outline-container-orgcac3c07" class="outline-4">
+<h4 id="orgcac3c07">Enable proper Unicode glyph support</h4>
+<div class="outline-text-4" id="text-orgcac3c07">
 <div class="org-src-container">
 <pre class="src src-emacs-lisp">
 (<span style="font-weight: bold;">defun</span> <span style="font-weight: bold;">dw/replace-unicode-font-mapping</span> (block-name old-font new-font)
@@ -1035,9 +1035,9 @@ Different platforms need different default font sizes, and <a href="https://mozi
 </div>
 </div>
 </div>
-<div id="outline-container-orgbdf71a4" class="outline-4">
-<h4 id="orgbdf71a4">Emojis in buffers</h4>
-<div class="outline-text-4" id="text-orgbdf71a4">
+<div id="outline-container-org8e4ef8b" class="outline-4">
+<h4 id="org8e4ef8b">Emojis in buffers</h4>
+<div class="outline-text-4" id="text-org8e4ef8b">
 <div class="org-src-container">
 <pre class="src src-emacs-lisp">
 (<span style="font-weight: bold;">use-package</span> emojify
@@ -1060,13 +1060,13 @@ Different platforms need different default font sizes, and <a href="https://mozi
 </div>
 </div>
 </div>
-<div id="outline-container-orga9a06da" class="outline-3">
-<h3 id="orga9a06da">Mode Line</h3>
-<div class="outline-text-3" id="text-orga9a06da">
+<div id="outline-container-orgdf47ec3" class="outline-3">
+<h3 id="orgdf47ec3">Mode Line</h3>
+<div class="outline-text-3" id="text-orgdf47ec3">
 </div>
-<div id="outline-container-org82ccd2d" class="outline-4">
-<h4 id="org82ccd2d">Basic Customization</h4>
-<div class="outline-text-4" id="text-org82ccd2d">
+<div id="outline-container-org8cc3018" class="outline-4">
+<h4 id="org8cc3018">Basic Customization</h4>
+<div class="outline-text-4" id="text-org8cc3018">
 <div class="org-src-container">
 <pre class="src src-emacs-lisp">
 (<span style="font-weight: bold;">setq</span> display-time-format <span style="font-style: italic;">"%l:%M %p %b %y"</span>
@@ -1076,9 +1076,9 @@ Different platforms need different default font sizes, and <a href="https://mozi
 </div>
 </div>
 </div>
-<div id="outline-container-orge3132e2" class="outline-4">
-<h4 id="orge3132e2">Enable Mode Diminishing</h4>
-<div class="outline-text-4" id="text-orge3132e2">
+<div id="outline-container-orgec7a59c" class="outline-4">
+<h4 id="orgec7a59c">Enable Mode Diminishing</h4>
+<div class="outline-text-4" id="text-orgec7a59c">
 <p>
 The <a href="https://github.com/myrjola/diminish.el">diminish</a> package hides pesky minor modes from the modelines.
 </p>
@@ -1091,9 +1091,9 @@ The <a href="https://github.com/myrjola/diminish.el">diminish</a> package hides 
 </div>
 </div>
 </div>
-<div id="outline-container-org720cbf5" class="outline-4">
-<h4 id="org720cbf5">Smart Mode Line</h4>
-<div class="outline-text-4" id="text-org720cbf5">
+<div id="outline-container-org46ea46a" class="outline-4">
+<h4 id="org46ea46a">Smart Mode Line</h4>
+<div class="outline-text-4" id="text-org46ea46a">
 <p>
 Prettify the modeline with <a href="https://github.com/Malabarba/smart-mode-line/">smart-mode-line</a>.  Really need to re-evaluate the
 ordering of <code>mode-line-format</code>.  Also not sure if <code>rm-excluded-modes</code> is needed
@@ -1157,9 +1157,9 @@ anymore if I set up <code>diminish</code> correctly.
 </div>
 </div>
 </div>
-<div id="outline-container-orgc52e962" class="outline-4">
-<h4 id="orgc52e962">Doom Modeline</h4>
-<div class="outline-text-4" id="text-orgc52e962">
+<div id="outline-container-org6f6d280" class="outline-4">
+<h4 id="org6f6d280">Doom Modeline</h4>
+<div class="outline-text-4" id="text-org6f6d280">
 <div class="org-src-container">
 <pre class="src src-emacs-lisp">
 <span style="font-weight: bold; font-style: italic;">;; </span><span style="font-weight: bold; font-style: italic;">You must run (all-the-icons-install-fonts) one time after
@@ -1204,9 +1204,9 @@ anymore if I set up <code>diminish</code> correctly.
 </div>
 </div>
 </div>
-<div id="outline-container-orgcf7e40d" class="outline-3">
-<h3 id="orgcf7e40d">Workspaces</h3>
-<div class="outline-text-3" id="text-orgcf7e40d">
+<div id="outline-container-org020daf1" class="outline-3">
+<h3 id="org020daf1">Workspaces</h3>
+<div class="outline-text-3" id="text-org020daf1">
 <div class="org-src-container">
 <pre class="src src-emacs-lisp">
 (<span style="font-weight: bold;">use-package</span> perspective
@@ -1236,9 +1236,9 @@ anymore if I set up <code>diminish</code> correctly.
 </div>
 </div>
 </div>
-<div id="outline-container-org0372da0" class="outline-3">
-<h3 id="org0372da0">Notifications</h3>
-<div class="outline-text-3" id="text-org0372da0">
+<div id="outline-container-org7edf606" class="outline-3">
+<h3 id="org7edf606">Notifications</h3>
+<div class="outline-text-3" id="text-org7edf606">
 <p>
 <a href="https://github.com/jwiegley/alert">alert</a> is a great library for showing notifications from other packages in a variety of ways.  For now I just use it to surface desktop notifications from package code.
 </p>
@@ -1265,9 +1265,9 @@ anymore if I set up <code>diminish</code> correctly.
 </div>
 </div>
 </div>
-<div id="outline-container-org7146b7f" class="outline-3">
-<h3 id="org7146b7f">Auto-Saving Changed Files</h3>
-<div class="outline-text-3" id="text-org7146b7f">
+<div id="outline-container-org2250001" class="outline-3">
+<h3 id="org2250001">Auto-Saving Changed Files</h3>
+<div class="outline-text-3" id="text-org2250001">
 <div class="org-src-container">
 <pre class="src src-emacs-lisp">
 (<span style="font-weight: bold;">use-package</span> super-save
@@ -1292,9 +1292,9 @@ anymore if I set up <code>diminish</code> correctly.
 </div>
 </div>
 </div>
-<div id="outline-container-orge1f7c50" class="outline-3">
-<h3 id="orge1f7c50">Auto-Reverting Changed Files</h3>
-<div class="outline-text-3" id="text-orge1f7c50">
+<div id="outline-container-org253db42" class="outline-3">
+<h3 id="org253db42">Auto-Reverting Changed Files</h3>
+<div class="outline-text-3" id="text-org253db42">
 <div class="org-src-container">
 <pre class="src src-emacs-lisp">
 <span style="font-weight: bold; font-style: italic;">;; </span><span style="font-weight: bold; font-style: italic;">Revert Dired and other buffers
@@ -1307,9 +1307,9 @@ anymore if I set up <code>diminish</code> correctly.
 </div>
 </div>
 </div>
-<div id="outline-container-org05ab54d" class="outline-3">
-<h3 id="org05ab54d">UI Toggles</h3>
-<div class="outline-text-3" id="text-org05ab54d">
+<div id="outline-container-orgb33722e" class="outline-3">
+<h3 id="orgb33722e">UI Toggles</h3>
+<div class="outline-text-3" id="text-orgb33722e">
 <div class="org-src-container">
 <pre class="src src-emacs-lisp">
 (dw/leader-key-def
@@ -1321,9 +1321,9 @@ anymore if I set up <code>diminish</code> correctly.
 </div>
 </div>
 </div>
-<div id="outline-container-org303d90f" class="outline-3">
-<h3 id="org303d90f">Highlight Matching Braces</h3>
-<div class="outline-text-3" id="text-org303d90f">
+<div id="outline-container-orgc7460af" class="outline-3">
+<h3 id="orgc7460af">Highlight Matching Braces</h3>
+<div class="outline-text-3" id="text-orgc7460af">
 <div class="org-src-container">
 <pre class="src src-emacs-lisp">
 (<span style="font-weight: bold;">use-package</span> paren
@@ -1335,9 +1335,9 @@ anymore if I set up <code>diminish</code> correctly.
 </div>
 </div>
 </div>
-<div id="outline-container-org3f7fb19" class="outline-3">
-<h3 id="org3f7fb19">Displaying World Time</h3>
-<div class="outline-text-3" id="text-org3f7fb19">
+<div id="outline-container-org861a977" class="outline-3">
+<h3 id="org861a977">Displaying World Time</h3>
+<div class="outline-text-3" id="text-org861a977">
 <p>
 <code>display-time-world</code> command provides a nice display of the time at a specified
 list of timezones.  Nice for working in a team with remote members.
@@ -1359,9 +1359,9 @@ list of timezones.  Nice for working in a team with remote members.
 </div>
 </div>
 </div>
-<div id="outline-container-org9c36482" class="outline-3">
-<h3 id="org9c36482">Pinentry</h3>
-<div class="outline-text-3" id="text-org9c36482">
+<div id="outline-container-orgf76c365" class="outline-3">
+<h3 id="orgf76c365">Pinentry</h3>
+<div class="outline-text-3" id="text-orgf76c365">
 <p>
 Emacs can be prompted for the PIN of GPG private keys, we just need to set
 <code>epa-pinentry-mode</code> to accomplish that:
@@ -1390,9 +1390,9 @@ Emacs can be prompted for the PIN of GPG private keys, we just need to set
 </div>
 </div>
 </div>
-<div id="outline-container-org6cb4e22" class="outline-3">
-<h3 id="org6cb4e22">TRAMP</h3>
-<div class="outline-text-3" id="text-org6cb4e22">
+<div id="outline-container-org20f27dd" class="outline-3">
+<h3 id="org20f27dd">TRAMP</h3>
+<div class="outline-text-3" id="text-org20f27dd">
 <div class="org-src-container">
 <pre class="src src-emacs-lisp">
 <span style="font-weight: bold; font-style: italic;">;; </span><span style="font-weight: bold; font-style: italic;">Set default connection mode to SSH
@@ -1402,9 +1402,9 @@ Emacs can be prompted for the PIN of GPG private keys, we just need to set
 </div>
 </div>
 </div>
-<div id="outline-container-org56b87bc" class="outline-3">
-<h3 id="org56b87bc">Emacs as External Editor</h3>
-<div class="outline-text-3" id="text-org56b87bc">
+<div id="outline-container-orgf1c4e9f" class="outline-3">
+<h3 id="orgf1c4e9f">Emacs as External Editor</h3>
+<div class="outline-text-3" id="text-orgf1c4e9f">
 <div class="org-src-container">
 <pre class="src src-emacs-lisp">
 (<span style="font-weight: bold;">defun</span> <span style="font-weight: bold;">dw/show-server-edit-buffer</span> (buffer)
@@ -1420,13 +1420,13 @@ Emacs can be prompted for the PIN of GPG private keys, we just need to set
 </div>
 </div>
 </div>
-<div id="outline-container-org061473e" class="outline-2">
-<h2 id="org061473e">Editing Configuration</h2>
-<div class="outline-text-2" id="text-org061473e">
+<div id="outline-container-org6079031" class="outline-2">
+<h2 id="org6079031">Editing Configuration</h2>
+<div class="outline-text-2" id="text-org6079031">
 </div>
-<div id="outline-container-org9d11453" class="outline-3">
-<h3 id="org9d11453">Tab Widths</h3>
-<div class="outline-text-3" id="text-org9d11453">
+<div id="outline-container-orgc3c5a24" class="outline-3">
+<h3 id="orgc3c5a24">Tab Widths</h3>
+<div class="outline-text-3" id="text-orgc3c5a24">
 <p>
 Default to an indentation size of 2 spaces since it's the norm for pretty much every language I use.
 </p>
@@ -1440,9 +1440,9 @@ Default to an indentation size of 2 spaces since it's the norm for pretty much e
 </div>
 </div>
 </div>
-<div id="outline-container-org3139e37" class="outline-3">
-<h3 id="org3139e37">Use spaces instead of tabs for indentation</h3>
-<div class="outline-text-3" id="text-org3139e37">
+<div id="outline-container-org9acbf30" class="outline-3">
+<h3 id="org9acbf30">Use spaces instead of tabs for indentation</h3>
+<div class="outline-text-3" id="text-org9acbf30">
 <div class="org-src-container">
 <pre class="src src-emacs-lisp">
 (<span style="font-weight: bold;">setq-default</span> indent-tabs-mode nil)
@@ -1451,9 +1451,9 @@ Default to an indentation size of 2 spaces since it's the norm for pretty much e
 </div>
 </div>
 </div>
-<div id="outline-container-orge40e44f" class="outline-3">
-<h3 id="orge40e44f">Commenting Lines</h3>
-<div class="outline-text-3" id="text-orge40e44f">
+<div id="outline-container-orgbb4353e" class="outline-3">
+<h3 id="orgbb4353e">Commenting Lines</h3>
+<div class="outline-text-3" id="text-orgbb4353e">
 <div class="org-src-container">
 <pre class="src src-emacs-lisp">
 (<span style="font-weight: bold;">use-package</span> evil-nerd-commenter
@@ -1474,9 +1474,9 @@ Default to an indentation size of 2 spaces since it's the norm for pretty much e
 </div>
 </div>
 </div>
-<div id="outline-container-org40be548" class="outline-3">
-<h3 id="org40be548">Automatically clean whitespace</h3>
-<div class="outline-text-3" id="text-org40be548">
+<div id="outline-container-org9323d5e" class="outline-3">
+<h3 id="org9323d5e">Automatically clean whitespace</h3>
+<div class="outline-text-3" id="text-org9323d5e">
 <div class="org-src-container">
 <pre class="src src-emacs-lisp">
 (<span style="font-weight: bold;">use-package</span> ws-butler
@@ -1498,9 +1498,9 @@ Default to an indentation size of 2 spaces since it's the norm for pretty much e
 </div>
 </div>
 </div>
-<div id="outline-container-org4293a57" class="outline-3">
-<h3 id="org4293a57">Use Parinfer for Lispy languages</h3>
-<div class="outline-text-3" id="text-org4293a57">
+<div id="outline-container-org7c8b49a" class="outline-3">
+<h3 id="org7c8b49a">Use Parinfer for Lispy languages</h3>
+<div class="outline-text-3" id="text-org7c8b49a">
 <div class="org-src-container">
 <pre class="src src-emacs-lisp">
 (<span style="font-weight: bold;">use-package</span> parinfer
@@ -1536,9 +1536,9 @@ Default to an indentation size of 2 spaces since it's the norm for pretty much e
 </div>
 </div>
 </div>
-<div id="outline-container-orgcf9e7d4" class="outline-3">
-<h3 id="orgcf9e7d4">Origami.el for Folding</h3>
-<div class="outline-text-3" id="text-orgcf9e7d4">
+<div id="outline-container-orgba21deb" class="outline-3">
+<h3 id="orgba21deb">Origami.el for Folding</h3>
+<div class="outline-text-3" id="text-orgba21deb">
 <div class="org-src-container">
 <pre class="src src-emacs-lisp">
 (<span style="font-weight: bold;">use-package</span> origami
@@ -1560,13 +1560,13 @@ Default to an indentation size of 2 spaces since it's the norm for pretty much e
 </div>
 </div>
 </div>
-<div id="outline-container-orgc349cbf" class="outline-2">
-<h2 id="orgc349cbf">Configuration Files</h2>
-<div class="outline-text-2" id="text-orgc349cbf">
+<div id="outline-container-orgfb9dca6" class="outline-2">
+<h2 id="orgfb9dca6">Configuration Files</h2>
+<div class="outline-text-2" id="text-orgfb9dca6">
 </div>
-<div id="outline-container-org5a18b79" class="outline-3">
-<h3 id="org5a18b79">Configuration file management with dotcrafter.el</h3>
-<div class="outline-text-3" id="text-org5a18b79">
+<div id="outline-container-org8cd7769" class="outline-3">
+<h3 id="org8cd7769">Configuration file management with dotcrafter.el</h3>
+<div class="outline-text-3" id="text-org8cd7769">
 <p>
 I've been working on a package called <a href="https://github.com/daviwil/dotcrafter.el">dotcrafter.el</a> for complete management of your dotfiles folder with special emphasis on configurations written with Org Mode.
 </p>
@@ -1597,9 +1597,9 @@ Check out my <a href="https://systemcrafters.cc/learning-emacs-lisp/">Learning E
 </div>
 </div>
 </div>
-<div id="outline-container-orga568f2d" class="outline-3">
-<h3 id="orga568f2d">Helpers</h3>
-<div class="outline-text-3" id="text-orga568f2d">
+<div id="outline-container-orga34dad1" class="outline-3">
+<h3 id="orga34dad1">Helpers</h3>
+<div class="outline-text-3" id="text-orga34dad1">
 <div class="org-src-container">
 <pre class="src src-emacs-lisp">
 (<span style="font-weight: bold;">defun</span> <span style="font-weight: bold;">dw/org-file-jump-to-heading</span> (org-file heading-title)
@@ -1625,9 +1625,9 @@ Check out my <a href="https://systemcrafters.cc/learning-emacs-lisp/">Learning E
 </div>
 </div>
 </div>
-<div id="outline-container-org5176d22" class="outline-3">
-<h3 id="org5176d22">Bindings</h3>
-<div class="outline-text-3" id="text-org5176d22">
+<div id="outline-container-orgd9b6eee" class="outline-3">
+<h3 id="orgd9b6eee">Bindings</h3>
+<div class="outline-text-3" id="text-orgd9b6eee">
 <div class="org-src-container">
 <pre class="src src-emacs-lisp">
 (dw/leader-key-def
@@ -1649,9 +1649,9 @@ Check out my <a href="https://systemcrafters.cc/learning-emacs-lisp/">Learning E
 </div>
 </div>
 </div>
-<div id="outline-container-org2a23ae7" class="outline-2">
-<h2 id="org2a23ae7">Stateful Keymaps with Hydra</h2>
-<div class="outline-text-2" id="text-org2a23ae7">
+<div id="outline-container-org7781233" class="outline-2">
+<h2 id="org7781233">Stateful Keymaps with Hydra</h2>
+<div class="outline-text-2" id="text-org7781233">
 <div class="org-src-container">
 <pre class="src src-emacs-lisp">
 (<span style="font-weight: bold;">use-package</span> hydra
@@ -1672,16 +1672,16 @@ Check out my <a href="https://systemcrafters.cc/learning-emacs-lisp/">Learning E
 </div>
 </div>
 </div>
-<div id="outline-container-orgb8e8463" class="outline-2">
-<h2 id="orgb8e8463">Completion System</h2>
-<div class="outline-text-2" id="text-orgb8e8463">
+<div id="outline-container-org46fbb86" class="outline-2">
+<h2 id="org46fbb86">Completion System</h2>
+<div class="outline-text-2" id="text-org46fbb86">
 <p>
 Trying this as an alternative to Ivy and Counsel.
 </p>
 </div>
-<div id="outline-container-orgf6dc470" class="outline-3">
-<h3 id="orgf6dc470">Preserve Minibuffer History with savehist-mode</h3>
-<div class="outline-text-3" id="text-orgf6dc470">
+<div id="outline-container-org8f53069" class="outline-3">
+<h3 id="org8f53069">Preserve Minibuffer History with savehist-mode</h3>
+<div class="outline-text-3" id="text-org8f53069">
 <div class="org-src-container">
 <pre class="src src-emacs-lisp">
 (<span style="font-weight: bold;">use-package</span> savehist
@@ -1698,9 +1698,9 @@ Trying this as an alternative to Ivy and Counsel.
 </div>
 </div>
 </div>
-<div id="outline-container-orga721f9c" class="outline-3">
-<h3 id="orga721f9c">Completions with Vertico</h3>
-<div class="outline-text-3" id="text-orga721f9c">
+<div id="outline-container-orgee7f79e" class="outline-3">
+<h3 id="orgee7f79e">Completions with Vertico</h3>
+<div class="outline-text-3" id="text-orgee7f79e">
 <div class="org-src-container">
 <pre class="src src-emacs-lisp">
 (<span style="font-weight: bold;">defun</span> <span style="font-weight: bold;">dw/minibuffer-backward-kill</span> (arg)
@@ -1746,9 +1746,9 @@ folder, otherwise delete a word"</span>
 </div>
 </div>
 </div>
-<div id="outline-container-orga5eb5aa" class="outline-3">
-<h3 id="orga5eb5aa">Completions in Regions with Corfu</h3>
-<div class="outline-text-3" id="text-orga5eb5aa">
+<div id="outline-container-org2808c8e" class="outline-3">
+<h3 id="org2808c8e">Completions in Regions with Corfu</h3>
+<div class="outline-text-3" id="text-org2808c8e">
 <div class="org-src-container">
 <pre class="src src-emacs-lisp">
 (<span style="font-weight: bold;">use-package</span> corfu
@@ -1767,9 +1767,9 @@ folder, otherwise delete a word"</span>
 </div>
 </div>
 </div>
-<div id="outline-container-org06b4d08" class="outline-3">
-<h3 id="org06b4d08">Improved Candidate Filtering with Orderless</h3>
-<div class="outline-text-3" id="text-org06b4d08">
+<div id="outline-container-org48f7e3e" class="outline-3">
+<h3 id="org48f7e3e">Improved Candidate Filtering with Orderless</h3>
+<div class="outline-text-3" id="text-org48f7e3e">
 <div class="org-src-container">
 <pre class="src src-emacs-lisp">
 (<span style="font-weight: bold;">use-package</span> orderless
@@ -1793,9 +1793,9 @@ folder, otherwise delete a word"</span>
 </div>
 </div>
 </div>
-<div id="outline-container-orgd6dc193" class="outline-3">
-<h3 id="orgd6dc193">Consult Commands</h3>
-<div class="outline-text-3" id="text-orgd6dc193">
+<div id="outline-container-org9997a2c" class="outline-3">
+<h3 id="org9997a2c">Consult Commands</h3>
+<div class="outline-text-3" id="text-org9997a2c">
 <p>
 Consult provides a lot of useful completion commands similar to Ivy's Counsel.
 </p>
@@ -1832,9 +1832,9 @@ Consult provides a lot of useful completion commands similar to Ivy's Counsel.
 </div>
 </div>
 </div>
-<div id="outline-container-org9209e41" class="outline-3">
-<h3 id="org9209e41">Switching Directories with consult-dir</h3>
-<div class="outline-text-3" id="text-org9209e41">
+<div id="outline-container-org83a3d58" class="outline-3">
+<h3 id="org83a3d58">Switching Directories with consult-dir</h3>
+<div class="outline-text-3" id="text-org83a3d58">
 <div class="org-src-container">
 <pre class="src src-emacs-lisp">
 (<span style="font-weight: bold;">use-package</span> consult-dir
@@ -1868,9 +1868,9 @@ Consult provides a lot of useful completion commands similar to Ivy's Counsel.
 </div>
 </div>
 </div>
-<div id="outline-container-org04f5431" class="outline-3">
-<h3 id="org04f5431">Completion Annotations with Marginalia</h3>
-<div class="outline-text-3" id="text-org04f5431">
+<div id="outline-container-org7238a2d" class="outline-3">
+<h3 id="org7238a2d">Completion Annotations with Marginalia</h3>
+<div class="outline-text-3" id="text-org7238a2d">
 <p>
 Marginalia provides helpful annotations for various types of minibuffer completions.  You can think of it as a replacement of <code>ivy-rich</code>.
 </p>
@@ -1899,9 +1899,9 @@ Marginalia provides helpful annotations for various types of minibuffer completi
 </div>
 </div>
 </div>
-<div id="outline-container-org5df7a4a" class="outline-3">
-<h3 id="org5df7a4a">Completion Actions with Embark</h3>
-<div class="outline-text-3" id="text-org5df7a4a">
+<div id="outline-container-org2d4fc1c" class="outline-3">
+<h3 id="org2d4fc1c">Completion Actions with Embark</h3>
+<div class="outline-text-3" id="text-org2d4fc1c">
 <div class="org-src-container">
 <pre class="src src-emacs-lisp">
 (<span style="font-weight: bold;">use-package</span> embark
@@ -1941,9 +1941,9 @@ Marginalia provides helpful annotations for various types of minibuffer completi
 </div>
 </div>
 </div>
-<div id="outline-container-org83ba610" class="outline-3">
-<h3 id="org83ba610">Launching apps</h3>
-<div class="outline-text-3" id="text-org83ba610">
+<div id="outline-container-org2e2f256" class="outline-3">
+<h3 id="org2e2f256">Launching apps</h3>
+<div class="outline-text-3" id="text-org2e2f256">
 <div class="org-src-container">
 <pre class="src src-emacs-lisp">
 (<span style="font-weight: bold;">use-package</span> app-launcher)
@@ -1964,9 +1964,9 @@ Marginalia provides helpful annotations for various types of minibuffer completi
 </div>
 </div>
 </div>
-<div id="outline-container-org4cdbc5e" class="outline-2">
-<h2 id="org4cdbc5e">Jumping with Avy</h2>
-<div class="outline-text-2" id="text-org4cdbc5e">
+<div id="outline-container-org1b5c62d" class="outline-2">
+<h2 id="org1b5c62d">Jumping with Avy</h2>
+<div class="outline-text-2" id="text-org1b5c62d">
 <div class="org-src-container">
 <pre class="src src-emacs-lisp">
 (<span style="font-weight: bold;">use-package</span> avy
